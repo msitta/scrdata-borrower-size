@@ -43,15 +43,18 @@ file** splits sharply by type of lender:
 
 Three segments carry the analysis; the others are shown for context.
 
-**The empty field describes the lender's underwriting method, not the
-borrower.** A bank underwrites against declared revenue, which is why
-that field is populated. A fintech underwriting against transaction flow (card
-receivables, instant payments, invoice history) has no reason to capture revenue
-at all. The missing value is a fingerprint of how the credit decision was made.
+**The reading: the empty field says more about the lender than about the
+borrower.** A bank underwrites against declared revenue, which is why that field
+is populated. A fintech that underwrites against transaction flow (card
+receivables, instant payments, invoice history) has less reason to record revenue
+at all. The reading comes from credit work, where the flow of receivables carries
+much of what a lender needs to know at the moment of decision. SCR.data does not
+record how a loan was underwritten, so this is an interpretation consistent with
+the pattern, not a tested result (see
+[What this project does not claim](#what-this-project-does-not-claim)).
 
-That reframing turns a data-quality nuisance into a readable signal: this series
-measures how much business credit is granted **without looking at revenue**, and
-how fast that practice is spreading.
+If the reading holds, the series also tracks how much business credit is granted
+**without looking at revenue**, and how fast that practice is spreading.
 
 ### Read the table twice
 
