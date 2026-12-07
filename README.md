@@ -74,18 +74,18 @@ this repository exists to make visible.
 
 ---
 
-## Why this matters to anyone working with the data
+## For SCR.data users, and for your own portfolio
 
-**If you consume SCR.data**, any analysis that filters or groups by borrower size
-silently drops a growing share of fintech lending. The bias is not random: it is
-concentrated in the fastest-growing segment. This repository documents where the
-field can be trusted and where it cannot.
+Any analysis that filters or groups SCR.data by borrower size silently drops a
+growing share of fintech lending, and the gap is concentrated in the
+fastest-growing segment. This repository documents where the field can be
+trusted and where it cannot.
 
-**If you hold a credit portfolio of your own**, the method transfers. The question
-"which fields in my registry degrade, for which counterparties, and from when" is
-answerable with the same approach: a control group that barely moves, a stability
-criterion that survives its own parameters, and an explicit statement of what the
-data cannot answer.
+The same check works on a credit portfolio of your own. To find which fields in
+a registry degrade, for which counterparties and from when, compare against a
+control group that moves an order of magnitude less, use a stability filter and
+show that the result holds as its threshold changes, and state what the data
+cannot answer.
 
 ---
 
